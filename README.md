@@ -44,11 +44,10 @@ Check that the target Mac supports the version you choose; this tool does not ch
 
 | Versions | Status |
 |---|---|
-| 10.13 High Sierra | The method made a drive that installed on a 27-inch iMac (A1312). The tool's download list and app assembly were checked on macOS 27, Apple silicon. |
+| 10.13 High Sierra | **Tested.** A full run (download, build, erase, write, check) on macOS 27, Apple silicon, matched a drive that installed on a 27-inch iMac (A1312) in every file but one: the copy of `createinstallmedia` inside the app, which differs only in its code signature. |
 | 10.10 to 10.12, 10.14 and later | **Not tested.** |
 
-The tool's own erase-and-write step has not been run yet on any version. The High Sierra
-drive above was written with the same commands by hand. Please report what works.
+The drive from the full run was compared file by file but not booted. Please report what works.
 
 ## How it works
 
